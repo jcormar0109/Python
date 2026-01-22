@@ -1,0 +1,6 @@
+seg = int(input("Ingresa la cantidad de segundos: "))
+hora = int(seg // 3600)
+seg2 = int(seg % 3600)
+min = int(seg2 // 60)
+sec = int(seg2 % 60)
+print(seg,"segundos son",hora,"horas,",min,"minutos y ",sec,"segundos")
